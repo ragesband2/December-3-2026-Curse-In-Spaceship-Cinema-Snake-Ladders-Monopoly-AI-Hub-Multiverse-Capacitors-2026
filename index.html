@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curse In Spaceship, Cinema Snake & Ladders Monopoly & AI Hub Multiverse Capacitors 2026</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Rajdhani', sans-serif;
+            background-color: #05050d;
+            background-image: 
+                radial-gradient(circle at 50% 0%, rgba(124, 58, 237, 0.15) 0%, transparent 70%),
+                radial-gradient(circle at 0% 100%, rgba(6, 182, 212, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 100% 100%, rgba(236, 72, 153, 0.15) 0%, transparent 50%);
+            background-attachment: fixed;
+            color: #e2e8f0;
+        }
+
+        .title-font {
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        /* 2-second ease animation requirement for neon glow hover */
+        .neon-card {
+            transition: all 2s ease;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5), inset 0 0 15px rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .neon-card:hover {
+            box-shadow: 0 0 25px rgba(6, 182, 212, 0.7), inset 0 0 15px rgba(236, 72, 153, 0.4);
+            border-color: #06b6d4;
+            transform: translateY(-4px) scale(1.02);
+        }
+
+        .neon-button {
+            transition: all 2s ease;
+            box-shadow: 0 0 8px rgba(236, 72, 153, 0.3);
+        }
+
+        .neon-button:hover {
+            box-shadow: 0 0 22px rgba(236, 72, 153, 0.9), 0 0 40px rgba(6, 182, 212, 0.7);
+            background-color: #ec4899;
+            color: #ffffff;
+        }
+
+        /* Glowing text effects */
+        .glow-title {
+            text-shadow: 0 0 10px rgba(6, 182, 212, 0.6), 0 0 20px rgba(236, 72, 153, 0.4), 0 0 30px rgba(168, 85, 247, 0.4);
+        }
+
+        .active-card {
+            border-color: #ec4899 !important;
+            box-shadow: 0 0 30px rgba(236, 72, 153, 0.8), inset 0 0 20px rgba(6, 182, 212, 0.5) !important;
+            background: rgba(15, 23, 42, 0.9) !important;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #090d16;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #3b82f6;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #ec4899;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col p-3 md:p-6">
+
+    <!-- HEADER SECTION -->
+    <header class="w-full text-center py-6 px-4 mb-6 bg-slate-950/80 backdrop-blur-md rounded-2xl border border-cyan-500/30 shadow-2xl relative overflow-hidden">
+        <div class="absolute -top-10 -left-10 w-40 h-40 bg-pink-500/10 rounded-full blur-3xl"></div>
+        <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-cyan-500/10 rounded-full blur-3xl"></div>
+
+        <div class="inline-block px-3 py-1 mb-2 rounded-full border border-pink-500/40 bg-pink-500/10 text-pink-400 text-xs font-semibold uppercase tracking-widest">
+            <i class="fa-solid fa-bolt mr-1"></i> 19 Capacitors Online
+        </div>
+        
+        <h1 class="title-font text-xl sm:text-2xl md:text-3xl lg:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-pink-500 to-purple-400 glow-title tracking-wide leading-tight">
+            Curse In Spaceship, Cinema Snake & Ladders Monopoly & AI Hub Multiverse Capacitors 2026
+        </h1>
+        
+        <p class="text-slate-400 text-xs sm:text-sm mt-2 max-w-3xl mx-auto">
+            Click any Flexbox Title below to instantly stream into the embedded viewer frame & dynamic registry table.
+        </p>
+    </header>
+
+    <!-- FLEXBOX GRID LAYOUT FOR 19 LINKS -->
+    <section class="mb-8">
+        <h2 class="title-font text-lg font-bold text-cyan-400 mb-4 flex items-center gap-2">
+            <i class="fa-solid fa-grip-vertical text-pink-500"></i> SELECT MULTIVERSE LINK (19 NODES)
+        </h2>
+        
+        <div id="flexboxContainer" class="flex flex-wrap gap-3.5 justify-center">
+            <!-- Dynamically populated via JS -->
+        </div>
+    </section>
+
+    <!-- MAIN VIEW & DATA TABLE SECTION -->
+    <main class="grid grid-cols-1 lg:grid-cols-12 gap-6 flex-grow">
+        
+        <!-- EMBEDDED IFRAME LIVE PREVIEW -->
+        <section class="lg:col-span-8 bg-slate-950/90 rounded-2xl border border-purple-500/30 p-3 sm:p-4 flex flex-col shadow-2xl">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-slate-800">
+                <div class="flex items-center gap-2">
+                    <span class="w-3 h-3 rounded-full bg-red-500 animate-pulse"></span>
+                    <span class="w-3 h-3 rounded-full bg-yellow-500"></span>
+                    <span class="w-3 h-3 rounded-full bg-green-500"></span>
+                    <h3 id="currentViewerTitle" class="title-font font-bold text-sm sm:text-base text-pink-400 ml-2 truncate max-w-xs sm:max-w-md">
+                        Select a Link Card
+                    </h3>
+                </div>
+                <button id="openNewTabTop" onclick="openCurrentInNewTab()" class="neon-button text-xs font-semibold px-3 py-1.5 rounded-lg bg-cyan-600/30 text-cyan-300 border border-cyan-400/50 flex items-center gap-1.5">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Open In New Tab
+                </button>
+            </div>
+
+            <!-- Frame Container -->
+            <div class="relative w-full h-[450px] sm:h-[550px] lg:h-[600px] bg-black/80 rounded-xl overflow-hidden border border-slate-800 flex items-center justify-center">
+                <iframe id="liveFrame" src="" class="w-full h-full border-0 hidden" title="Live Preview"></iframe>
+                
+                <div id="placeholderOverlay" class="text-center p-6 flex flex-col items-center justify-center">
+                    <i class="fa-solid fa-gamepad text-5xl text-purple-500/40 mb-3 animate-bounce"></i>
+                    <p class="title-font text-slate-300 text-lg">READY TO LOAD</p>
+                    <p class="text-slate-500 text-xs sm:text-sm max-w-sm mt-1">Click on any of the 19 Flexbox title buttons above to launch the application here.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- DYNAMIC DATA TABLE & DETAILS -->
+        <section class="lg:col-span-4 flex flex-col gap-4">
+            
+            <!-- CURRENT SELECTION CARD -->
+            <div class="bg-slate-950/90 rounded-2xl border border-cyan-500/30 p-4 shadow-xl">
+                <h3 class="title-font font-bold text-cyan-400 text-sm mb-3 flex items-center gap-2">
+                    <i class="fa-solid fa-circle-info text-pink-500"></i> SELECTED NODE DETAILS
+                </h3>
+                <div class="space-y-2 text-sm">
+                    <div>
+                        <span class="text-slate-500 text-xs block">INDEX:</span>
+                        <span id="detailIndex" class="font-mono text-purple-400 font-bold">#--</span>
+                    </div>
+                    <div>
+                        <span class="text-slate-500 text-xs block">TITLE:</span>
+                        <span id="detailTitle" class="font-bold text-slate-200">None Selected</span>
+                    </div>
+                    <div>
+                        <span class="text-slate-500 text-xs block">URL:</span>
+                        <a id="detailUrl" href="#" target="_blank" class="font-mono text-xs text-cyan-400 hover:underline break-all block truncate">
+                            N/A
+                        </a>
+                    </div>
+                    <div class="pt-2">
+                        <button id="detailLaunchBtn" onclick="openCurrentInNewTab()" disabled class="w-full py-2.5 rounded-xl bg-slate-800 text-slate-500 font-bold title-font text-xs tracking-wider transition-all border border-slate-700 flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-rocket"></i> OPEN LINK IN NEW TAB
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- COMPLETE MULTIVERSE REGISTRY TABLE -->
+            <div class="bg-slate-950/90 rounded-2xl border border-slate-800 p-4 shadow-xl flex-grow flex flex-col overflow-hidden">
+                <h3 class="title-font font-bold text-purple-400 text-sm mb-3 flex items-center justify-between">
+                    <span><i class="fa-solid fa-table-list mr-1"></i> FULL REGISTRY (19 LINKS)</span>
+                    <span class="text-xs text-slate-500 font-normal">Interactive</span>
+                </h3>
+                
+                <div class="overflow-y-auto max-h-[380px] rounded-lg border border-slate-800">
+                    <table class="w-full text-left text-xs text-slate-300">
+                        <thead class="bg-slate-900 text-cyan-400 sticky top-0 uppercase title-font font-bold">
+                            <tr>
+                                <th class="p-2 border-b border-slate-800 w-8">#</th>
+                                <th class="p-2 border-b border-slate-800">Title</th>
+                                <th class="p-2 border-b border-slate-800 text-right">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody" class="divide-y divide-slate-800/60 bg-slate-950/50">
+                            <!-- Dynamically populated -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="mt-8 text-center text-xs text-slate-600 py-4 border-t border-slate-900">
+        Curse In Spaceship & Monopoly AI Hub Multiverse &copy; 2026 | Built with Cyberpunk Neon Flexbox Architecture
+    </footer>
+
+    <script>
+        // 19 Complete Links Data
+        const multiverseLinks = [
+            { id: 1, title: "Curse In Spaceship Inventory Classic", url: "https://ragesband1.github.io/December-2-2026-Curse-In-Spaceship-Inventory-Classic/", tag: "Classic" },
+            { id: 2, title: "The Curse In Spaceship Down To Earth (FIXED)", url: "https://ragesband1.github.io/December-2-2026-The-Curse-In-Spaceship-Down-To-Earth---FIXED/", tag: "Fixed" },
+            { id: 3, title: "Gemini Claude Meta AI Curse In Spaceship 2026 GAMES", url: "https://ragesband1.github.io/December-2-2026-Gemini-Claude-Meta-AI-Curse-In-Spaceship-2026-GAMES/", tag: "AI Games" },
+            { id: 4, title: "The Curse In Spaceship Down To Earth (Lodi vs Werpanot)", url: "https://ragesband1.github.io/December-2-2026-The-Curse-In-Spaceship-Down-To-Earth---Lodi-vs-Werpanot/", tag: "Battle" },
+            { id: 5, title: "Sine Ahas Hagdan Monopoly", url: "https://ragesband1.github.io/December-3-2026-Sine-Ahas-Hagdan-Monopoly/", tag: "Monopoly" },
+            { id: 6, title: "Cinema Quest 2025 Monopoly Snakes Ladders", url: "https://ragesband1.github.io/December-3-2026-Cinema-Quest-2025-Monopoly-Snakes-Ladders/", tag: "Snakes" },
+            { id: 7, title: "Interactive AI VR Voice Hub", url: "https://ragesband1.github.io/December-3-2026-Interactive-AI-VR-Voice-Hub/", tag: "VR Voice" },
+            { id: 8, title: "Lodi vs Werpanot VR", url: "https://ragesband1.github.io/December-3-2026-Lodi-vs-Werpanot-VR/", tag: "VR Arena" },
+            { id: 9, title: "LODI vs WERPANOT VR AI Game", url: "https://ragesband1.github.io/December-3-2026-LODI-vs-WERPANOT---VR-AI-Game/", tag: "AI VR" },
+            { id: 10, title: "LAHAT NG GEMINI Complete Links", url: "https://ragesband1.github.io/December-3-2026-LAHAT-NG-GEMINI---Complete-Links/", tag: "Gemini Hub" },
+            { id: 11, title: "CHATGPT 5.1 GEMINI 3 GROK 4 Lahat Links", url: "https://ragesband1.github.io/December-3-2026-CHATGPT-5.1-GEMINI-3-GROK-4---Lahat-Links/", tag: "All AI" },
+            { id: 12, title: "ALL AI ULTIMATE Password Protected", url: "https://ragesband1.github.io/December-3-2026-ALL-AI-ULTIMATE---Password-Protected/", tag: "Secure" },
+            { id: 13, title: "ALL AI ULTIMATE Password Protected 2 Teamily AI", url: "https://ragesband1.github.io/December-3-2026-ALL-AI-ULTIMATE---Password-Protected-2-Teamily-AI/", tag: "Teamily" },
+            { id: 14, title: "ALL AI ULTIMATE History Visits", url: "https://ragesband1.github.io/December-3-2026-ALL-AI-ULTIMATE-History-Visits/", tag: "History" },
+            { id: 15, title: "LAHAT NG GEMINI", url: "https://ragesband1.github.io/December-3-2026-LAHAT-NG-GEMINI/", tag: "Gemini" },
+            { id: 16, title: "Ultimate AI Matrix Hub", url: "https://ragesband2.github.io/December-3-2026-Ultimate-AI-Matrix-Hub/", tag: "Matrix" },
+            { id: 17, title: "Ultimate AI Matrix Hub With AI Voices And Surprise Fireworks Dialog Box", url: "https://ragesband2.github.io/December-3-2026-Ultimate-AI-Matrix-Hub-With-AI-Voices-And-Surprise-Fireworks-Dialog-Box/", tag: "Fireworks" },
+            { id: 18, title: "LODI vs WERPANOT VR Battle Arena", url: "https://ragesband2.github.io/December-3-2026-LODI-vs-WERPANOT-VR-Battle-Arena/", tag: "Arena" },
+            { id: 19, title: "LODI VR SPACE Gemini Universe", url: "https://ragesband2.github.io/December-3-2026-LODI-VR-SPACE-Gemini-Universe/", tag: "Universe" }
+        ];
+
+        let currentActiveUrl = "";
+
+        // DOM Elements
+        const flexboxContainer = document.getElementById('flexboxContainer');
+        const tableBody = document.getElementById('tableBody');
+        const liveFrame = document.getElementById('liveFrame');
+        const placeholderOverlay = document.getElementById('placeholderOverlay');
+        const currentViewerTitle = document.getElementById('currentViewerTitle');
+        const detailIndex = document.getElementById('detailIndex');
+        const detailTitle = document.getElementById('detailTitle');
+        const detailUrl = document.getElementById('detailUrl');
+        const detailLaunchBtn = document.getElementById('detailLaunchBtn');
+
+        // Render Flexbox items & Table entries
+        function initializeApp() {
+            flexboxContainer.innerHTML = '';
+            tableBody.innerHTML = '';
+
+            multiverseLinks.forEach((item, index) => {
+                // 1. Render Flexbox Card Button with 2s transition ease
+                const card = document.createElement('div');
+                card.className = `neon-card flex-1 min-w-[240px] max-w-[320px] bg-slate-900/90 rounded-xl p-3 cursor-pointer flex flex-col justify-between group`;
+                card.id = `card-${item.id}`;
+                card.onclick = () => selectLink(item.id);
+
+                card.innerHTML = `
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="text-xs font-mono text-cyan-400 font-bold bg-cyan-950/80 px-2 py-0.5 rounded border border-cyan-800/50">
+                            NODE #${item.id}
+                        </span>
+                        <span class="text-[10px] font-semibold text-pink-400 bg-pink-950/50 px-1.5 py-0.5 rounded border border-pink-800/40">
+                            ${item.tag}
+                        </span>
+                    </div>
+                    <h4 class="title-font text-xs sm:text-sm font-bold text-slate-100 group-hover:text-cyan-300 transition-colors line-clamp-2 my-1">
+                        ${item.title}
+                    </h4>
+                    <button class="neon-button mt-3 w-full py-1.5 px-3 rounded-lg bg-slate-800 text-xs font-semibold text-cyan-300 border border-cyan-500/30 flex items-center justify-center gap-1.5">
+                        <i class="fa-solid fa-play text-[10px]"></i> Launch Node
+                    </button>
+                `;
+                flexboxContainer.appendChild(card);
+
+                // 2. Render Table Row
+                const tr = document.createElement('tr');
+                tr.className = "hover:bg-slate-900/80 transition-colors cursor-pointer";
+                tr.id = `row-${item.id}`;
+                tr.onclick = () => selectLink(item.id);
+
+                tr.innerHTML = `
+                    <td class="p-2 font-mono text-cyan-400 font-bold">${item.id}</td>
+                    <td class="p-2 font-medium truncate max-w-[160px]" title="${item.title}">${item.title}</td>
+                    <td class="p-2 text-right">
+                        <a href="${item.url}" target="_blank" onclick="event.stopPropagation()" class="text-pink-400 hover:text-pink-300 p-1">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </td>
+                `;
+                tableBody.appendChild(tr);
+            });
+
+            // Automatically load first item on start
+            selectLink(1);
+        }
+
+        // Active selection logic
+        function selectLink(id) {
+            const selected = multiverseLinks.find(item => item.id === id);
+            if (!selected) return;
+
+            currentActiveUrl = selected.url;
+
+            // Highlight Cards
+            document.querySelectorAll('.neon-card').forEach(c => c.classList.remove('active-card'));
+            const activeCard = document.getElementById(`card-${id}`);
+            if (activeCard) activeCard.classList.add('active-card');
+
+            // Highlight Table Rows
+            document.querySelectorAll('#tableBody tr').forEach(r => r.classList.remove('bg-slate-800/80', 'text-cyan-300'));
+            const activeRow = document.getElementById(`row-${id}`);
+            if (activeRow) activeRow.classList.add('bg-slate-800/80', 'text-cyan-300');
+
+            // Load iframe
+            placeholderOverlay.classList.add('hidden');
+            liveFrame.classList.remove('hidden');
+            liveFrame.src = selected.url;
+
+            // Update Header & Detail Panel
+            currentViewerTitle.textContent = `#${selected.id} - ${selected.title}`;
+            detailIndex.textContent = `#${selected.id} / 19`;
+            detailTitle.textContent = selected.title;
+            detailUrl.textContent = selected.url;
+            detailUrl.href = selected.url;
+
+            // Enable open button
+            detailLaunchBtn.disabled = false;
+            detailLaunchBtn.className = "w-full py-2.5 rounded-xl bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-500 hover:to-purple-500 text-white font-bold title-font text-xs tracking-wider transition-all shadow-lg hover:shadow-pink-500/50 flex items-center justify-center gap-2 cursor-pointer";
+        }
+
+        function openCurrentInNewTab() {
+            if (currentActiveUrl) {
+                window.open(currentActiveUrl, '_blank');
+            }
+        }
+
+        // Initialize on page load
+        window.onload = initializeApp;
+    </script>
+</body>
+</html>
